@@ -6,7 +6,6 @@
     <title>Login - Campus Flow</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
     <link rel="stylesheet" href="styles.css">
-    <script src="config.js"></script>
 </head>
 <body>
     <div class="auth-container">
@@ -40,9 +39,8 @@
                     </select>
                 </div>
                 
-                <button type="submit" class="btn btn-primary" id="submitBtn">
+                <button type="submit" class="btn btn-primary">
                     <span class="btn-text">Sign In</span>
-                    <span class="spinner" style="display: none;"></span>
                 </button>
             </form>
             
@@ -68,14 +66,10 @@
             
             const role = document.getElementById('role').value;
             
-            // Create user with entered email (for display)
-            const email = document.getElementById('email').value;
-            const name = email.split('@')[0].replace(/[._]/g, ' ').replace(/\b\w/g, l => l.toUpperCase()) || role.charAt(0).toUpperCase() + role.slice(1) + ' User';
-            
             const user = {
                 id: 'user-' + Date.now(),
-                name: name,
-                email: email || role + '@campusflow.in',
+                name: role.charAt(0).toUpperCase() + role.slice(1) + ' User',
+                email: role + '@campusflow.in',
                 role: role
             };
             
