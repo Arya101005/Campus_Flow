@@ -1,29 +1,41 @@
 # Campus Flow
 
-A comprehensive campus management system with student, teacher, and admin dashboards.
+Campus Flow is a campus management system with dashboards for students, teachers, and administrators.
 
-## Features
-- Student Dashboard - View tasks, events, and track progress
-- Teacher Dashboard - Manage classes, create tasks, grade submissions
-- Admin Dashboard - Manage users, classes, events, and data uploads
+| Role | What you can do |
+| --- | --- |
+| Student | View tasks and campus events, and track your progress. |
+| Teacher | Manage classes, create tasks, and grade submissions. |
+| Administrator | Manage users, classes, events, and data uploads. |
 
-## Tech Stack
-- Frontend: HTML, CSS, JavaScript
-- Backend: Node.js, Express, MongoDB
-- Authentication: JWT
+## Tech stack
+
+- **Frontend:** HTML, CSS, and JavaScript
+- **Backend:** Node.js, Express, and MongoDB (via Mongoose)
+- **Authentication:** JSON Web Tokens (JWT)
+
+## Run locally
+
+1. Install Node.js with npm and make sure you have access to a MongoDB database for development.
+2. Clone the repository and install the backend dependencies.
+
+   ```sh
+   git clone https://github.com/Arya101005/Campus_Flow.git
+   cd Campus_Flow/backend
+   npm ci
+   ```
+
+3. In your local copy of [`backend/config.js`](backend/config.js), set `MONGODB_URI` to your development database and set your own `JWT_SECRET`. Keep those values out of commits.
+4. From `backend/`, start the server.
+
+   ```sh
+   npm start
+   ```
+
+5. Open [http://localhost:5000](http://localhost:5000) using the default port. Express serves the interface from [`frontend/`](frontend/). Sign in with an account for your role in the configured database.
 
 ## Deployment
-- Frontend: Vercel (static site)
-- Backend: Render/Railway (Node.js server)
-- Database: MongoDB Atlas
 
-## Login Credentials
-- Admin: admin@campusflow.in / admin123
-- Teacher: rajesh.kumar@campusflow.in / teacher123
-- Student: aryan.singh@campusflow.in / student123
-
-## Getting Started
-1. Clone the repository
-2. Install backend dependencies: `cd backend && npm install`
-3. Start backend server: `cd backend && npm start`
-4. Frontend can be opened directly in browser (index.html)
+- **Frontend:** Vercel (static files from `frontend/`)
+- **Backend:** Render or Railway (Node.js server from `backend/`)
+- **Database:** MongoDB Atlas
