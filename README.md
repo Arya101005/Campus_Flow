@@ -34,7 +34,7 @@ Campus Flow is a campus management system with dashboards for students, teachers
 
 5. Open [http://localhost:5000](http://localhost:5000) using the default port. Express serves the interface from [`frontend/`](frontend/). Sign in with an account for your role in the configured database.
 
-## Deployment with efficent workflow
+## Deployment with efficent workflow.
 
 - **Frontend:** Vercel (static files from `frontend/`)
 - **Backend:** Render or Railway (Node.js server from `backend/`)
